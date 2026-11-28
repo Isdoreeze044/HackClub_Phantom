@@ -2,19 +2,19 @@ GODOT DASH
 
 Why I made it - It was an inspiration from Geometry Dash and the classic google dino game
 
-Current features
--Procedural Generation
--Player Movement
--Random spawning obstacles
+Current features:
+Procedural Generation
+,Player Movement
+,Random spawning obstacles.
 
 Tools used- Godot, GDScript and Microsoft Paint
 
-Development
+Development:
 Firstly, after MazeRush was rejected by Pixl, I felt hopeless and I totally had no ideas for another game, so I wanted to search up for games I could make from someone else's tutorial video and then add some cool stuff, but I had no internet and I started playing the dino runner game.and that was the driving force that  inspired me to make Godot dash.
 
 However, it wasn't as easy as I expected. For the randomly spawning blocks, I wanted to make them behave like the ones in Geometry Dash so you could be able to jumo on top of them but die when you hit them on the edges, and so far, I'm not getting much ideas to make the game interesting but I will come up with something! 
 
-Installation
+Installation:
 For now, Godot Dash is still under development , so there isn't an exported playable version yet.
 
 To run the project:

@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://dcl3456oi58b4"]
+
+[ext_resource type="Script" uid="uid://yqfvgjhhil0n" path="res://script/player.gd" id="1_hjaqi"]
+[ext_resource type="Texture2D" uid="uid://bgw1y5loh0kwl" path="res://assets/cubeguy.png" id="2_hjaqi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xo3ru"]
+size = Vector2(140, 134)
+
+[node name="player" type="CharacterBody2D" groups=["player"]]
+script = ExtResource("1_hjaqi")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_hjaqi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_xo3ru")
